@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { X } from "lucide-react";
 
 const fiveKUrl = "https://runsignup.com/Race/TX/Mcallen/CosmicGlow5KRunWalk";
-const flyerUrl = "/files/popups/Home-for-the-Holidays-Flyer.png";
+const flyerUrl = "/files/popups/dream-home.png";
 const flyerDismissedKey = "ahsti-fall-event-flyer-dismissed";
 
 type EventPopupsProps = {
@@ -14,7 +14,7 @@ type EventPopupsProps = {
 
 export default function EventPopups({
   enableFiveK = false,
-  enableFlyer = false, //disable flyer
+  enableFlyer = true, //disable flyer
 }: EventPopupsProps) {
   const [showFiveK, setShowFiveK] = useState(enableFiveK);
   const [showFlyer, setShowFlyer] = useState(false);
