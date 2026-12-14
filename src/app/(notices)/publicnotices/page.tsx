@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 };
 
   const notices = [
+    { name: "December 2026 Board Agenda", href: "/notices/board-meetings/Board-Meeting-Agenda-Dec-26.pdf" },
     { name: "November 2026 Board Agenda", href: "/notices/board-meetings/Board-Meeting-Agenda-November-2026.pdf" },
     { name: "October 2026 Board Agenda", href: "/notices/board-meetings/Board Meeting Agenda_October2026 posting.pdf" },
     { name: "September 2026 Board Agenda", href: "/notices/board-meetings/Board Meeting Agenda_Sep-2026.pdf" },
