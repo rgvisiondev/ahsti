@@ -143,7 +143,18 @@ export default function Header() {
                       <h5 className="hover:text-primary transition">{item.name}</h5>
                     </Link>
                   ) : (
-                    <Link href={item.link}>
+                    <Link
+                      href={item.link}
+                      onClick={() => {
+                        if (item.name === "HERBuilt®") {
+                          if (window.location.pathname === "/herbuilt") {
+                            document.dispatchEvent(new Event("ahsti:open-herbuilt-flyer"));
+                          } else {
+                            window.sessionStorage.setItem("ahsti:open-herbuilt-flyer", "true");
+                          }
+                        }
+                      }}
+                    >
                       <h5 className="hover:text-primary transition">{item.name}</h5>
                     </Link>
                   )
@@ -204,7 +215,16 @@ export default function Header() {
                 {!item.children ? (
                   <Link
                     href={item.link}
-                    onClick={() => setMenuOpen(false)}
+                    onClick={() => {
+                      setMenuOpen(false);
+                      if (item.name === "HERBuilt®") {
+                        if (window.location.pathname === "/herbuilt") {
+                          document.dispatchEvent(new Event("ahsti:open-herbuilt-flyer"));
+                        } else {
+                          window.sessionStorage.setItem("ahsti:open-herbuilt-flyer", "true");
+                        }
+                      }
+                    }}
                     className="py-2 text-lg hover:text-primary block"
                   >
                     {item.name}
