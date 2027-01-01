@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { X } from "lucide-react";
 
 const fiveKUrl = "https://runsignup.com/Race/TX/Mcallen/CosmicGlow5KRunWalk";
-const flyerUrl = "/files/popups/dream-home.png";
+const flyerUrl = "/files/popups/50-deposit-flyer.png";
 const flyerDismissedKey = "ahsti-fall-event-flyer-dismissed";
 const herBuiltFlyerUrl = "/files/popups/HerBuilt.png";
 const herBuiltReserveUrl = "https://her-built.org/reserve.html?lang=en";
